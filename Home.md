@@ -3,17 +3,27 @@ Welcome to the folks-alps wiki!
 These are some of the standards that I want to create ALPS for.
 
 # [OASIS CIQ TC](https://www.oasis-open.org/committees/ciq/):
-A standard of info not just about customers but any party (org/person) -centric information  
-CIQ = Customer Information Quality  
-TC = Technical Committee
+A standard of info not just about customers but any party (org/person) -centric information
 
-Standards last updated: September 16, 2013
+*CIQ = Customer Information Quality*  
+*TC = Technical Committee*
+
+Specs marked "stable" with no intention to update on: September 16, 2013
 
 ## Specs
-* Name: "[extensible Name Language (xNL)]()"
-* Address: "[extensible Address Language (xAL)]()"
-* Party: "[extensible Party Information Language (xPIL)]()"
-* Party Relationships: "[extensible Party Relationships Language (xPRL)]()"
+* xNL: extensible **Name** Language
+* xAL: extensible **Address** Language
+* xNAL: extensible **Name and Address** Language
+* xPIL: extensible **Party Information** Language
+* xPRL: extensible **Party Relationships** Language
+
+Sadly, the specs are not hosted online, you have to download a zip file and access them locally.
+* [xNL, xAL, XNAL, xPIL V3.0 CS02](http://www.oasis-open.org/committees/download.php/29877/OASIS%20CIQ%20V3.0%20CS02.zip) (Dated 20 Sept 2008; Released Nov 2008)  
+*file:///\<zip-extraction-path\>/ciq-v3/ciq/v3.0/spec/ciq-specs-v3-cs2.htm*
+* [xPRL v3.0 CS](http://www.oasis-open.org/committees/download.php/35107/OASIS%20CIQ%20xPRL%20V3.0%20CS.zip) (Dated 1 Nov 2009; Released Nov 2009)  
+*file:///\<zip-extraction-path\>/ciq-xprl-v3/ciq/v3.0/spec/ciq-xprl-specs-v3%20cs.htm*
+
+*CS = Committee Specification*
 
 # [GEDCOM X](http://www.gedcomx.org/)
 Genealogical data standard (all about people)
